@@ -20,7 +20,7 @@
 const christian = {
   work: "Property management operations, almost five years",
   handles: ["Leasing", "Tenants", "Repairs", "Money", "Collections", "Hiring", "Systems"],
-  building: "RentlyO, a property management platform",
+  building: "RentlyO, a property management platform (getrentlyo.vercel.app)",
   openTo: ["Full-time remote roles", "Consulting"],
 };
 ```
@@ -38,13 +38,15 @@ The ideas for my software come from doing the work it handles. The full story, w
 <tr>
 <td width="50%" valign="top">
 
-### 🏘️ RentlyO
+### 🏘️ [RentlyO](https://getrentlyo.vercel.app/)
 
 **PROPERTY MANAGEMENT · SAAS · TYPESCRIPT**
 
 A full property management platform I designed and built from my own experience. A lead becomes a showing, an application, a move-in and a tenancy without being typed twice. Repairs, inspections, renewals and collections live in the same place.
 
-<sub>React, TypeScript and Supabase · In staging · Private code, [watch the demo](https://christianjay.vercel.app/#projects)</sub>
+[**Visit the website ↗**](https://getrentlyo.vercel.app/)
+
+<sub>React, TypeScript and Supabase · Open for demos · Private code</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -62,13 +64,13 @@ The brand and website of a company that began without either. Renters in six Mis
 <tr>
 <td width="50%" valign="top">
 
-### 📖 [Sanga](https://sanga-ph.vercel.app/)
+### 📖 [Sanga](https://sanga-bible.vercel.app/)
 
 **OFFLINE FIRST · APP · TYPESCRIPT**
 
 A Bible, journal and discipleship app that works offline, with private journals and shared reading plans.
 
-[**Open the app ↗**](https://sanga-ph.vercel.app/)
+[**Visit the website ↗**](https://sanga-bible.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
